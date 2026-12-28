@@ -14,7 +14,7 @@ let deviceIdValue = null;
 let config = {
     api_url: "https://arminserver.alwaysdata.net",
     turnstile_sitekey: "1x00000000000000000000AA",
-    share_text: "Firma para pedir la expulsión del moderador Armin.",
+    share_text: "Firma para pedir la expulsión de Armin.",
 };
 let count = null;
 

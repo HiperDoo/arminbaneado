@@ -150,10 +150,10 @@ a { color: var(--link); text-decoration: none; }
 .mock .d-btn { pointer-events: none; }
 
 /* Motivos */
-.motivos-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; max-width: 920px; margin-inline: auto; }
+.motivos-grid { columns: 2; column-gap: 16px; max-width: 920px; margin-inline: auto; }
 .d-mention--static { cursor: default; }
 .d-mention--static:hover { background: rgba(88, 101, 242, 0.3); color: var(--blurple-soft); }
-.motivo { padding: 16px 12px; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; }
+.motivo { break-inside: avoid; margin-bottom: 16px; padding: 16px 12px; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; }
 .motivo .d-msg { padding: 2px 8px 2px 60px; }
 .motivo .d-msg-avatar { left: 8px; }
 .motivo .d-msg-actions { top: -12px; right: 4px; }
@@ -231,7 +231,6 @@ a { color: var(--link); text-decoration: none; }
     .hero-actions { justify-content: center; }
     .hero-copy { max-width: 640px; margin-inline: auto; }
     .hero-card .d-profile { transform: none; }
-    .motivos-grid { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 760px) {
@@ -243,7 +242,7 @@ a { color: var(--link); text-decoration: none; }
     .hero-card .d-profile { width: min(340px, calc(100vw - 32px)); }
     .bento { grid-template-columns: 1fr; }
     .tile--big { grid-row: auto; }
-    .motivos-grid { grid-template-columns: 1fr; }
+    .motivos-grid { columns: 1; }
     .cta-actions, .cta-actions .d-btn { width: 100%; }
     .footer-legal { margin-left: 0; }
 

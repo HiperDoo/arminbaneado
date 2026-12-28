@@ -7,11 +7,6 @@
   "banner_color": "#000000",
   "roles": [
     {
-      "name": "MODERADOR",
-      "color": "#ABABFA",
-      "icon": "/img/role-moderador.png"
-    },
-    {
       "name": "BØØSTER",
       "color": "#EE6CE9",
       "icon": "/img/role-booster.png"
